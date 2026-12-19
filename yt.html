@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- YouTube plays only for a page that sends a Referer: this page's origin goes with every request. -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>LinkFim · YouTube</title>
+    <style>
+      html, body, #player { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="player"></div>
+    <script>
+      // LinkFim's YouTube relay (docs/DESIGN.md 3.7, app/src/data/relay.ts). A TV runs LinkFim from
+      // file://, which sends no Referer, and YouTube then refuses to play (error 153). So the TV frames
+      // this page, served from an https origin, which holds YouTube's IFrame player and talks to the
+      // app with postMessage: calls in ({ yt: 1, call, args }), the player's state, time and length out
+      // every RELAY_EVERY ms and on each change ({ yt: 1, type: "state", state, time, duration }), then
+      // "ready" and "error" ({ code }). The video and the player's settings come in the hash, as JSON:
+      // { "id": "<video key>", "vars": { ...playerVars } }; with no id the player waits for loadVideoById
+      // (the app keeps one relay frame warm and plays each video in it).
+      // Plain ES5 and no API above Chrome 53: a Samsung Tizen 5.5 TV runs Chrome 69, an LG webOS 4.5
+      // TV Chrome 53.
+      (function () {
+        // YouTube's script calls queueMicrotask (Chrome 71); the TVs' browsers have none.
+        if (typeof window.queueMicrotask !== 'function') {
+          window.queueMicrotask = function (fn) {
+            Promise.resolve().then(fn)['catch'](function (e) {
+              setTimeout(function () {
+                throw e;
+              }, 0);
+            });
+          };
+        }
+      })();
+
+      var CALLS = ['loadVideoById', 'cueVideoById', 'playVideo', 'pauseVideo', 'seekTo', 'mute', 'unMute', 'setVolume', 'stopVideo'];
+      var RELAY_EVERY = 250;
+      var app = window.parent;
+      var player;
+      var ready = false;
+
+      function post(message) {
+        message.yt = 1;
+        app.postMessage(JSON.stringify(message), '*');
+      }
+
+      function report() {
+        if (!ready || !player || !player.getPlayerState) return;
+        post({ type: 'state', state: player.getPlayerState(), time: player.getCurrentTime() || 0, duration: player.getDuration() || 0 });
+      }
+
+      var setup = {};
+      try {
+        setup = JSON.parse(decodeURIComponent(location.hash.slice(1))) || {};
+      } catch (e) {
+        setup = {};
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        var vars = setup.vars || {};
+        vars.origin = location.protocol + '//' + location.host;
+        vars.enablejsapi = 1;
+        var options = {
+          width: '100%',
+          height: '100%',
+          playerVars: vars,
+          events: {
+            onReady: function () {
+              ready = true;
+              post({ type: 'ready' });
+              report();
+              setInterval(report, RELAY_EVERY);
+            },
+            onStateChange: report,
+            onError: function (e) {
+              post({ type: 'error', code: e.data });
+            }
+          }
+        };
+        // No video: a frame the app keeps warm, which plays what loadVideoById asks for later.
+        if (setup.id) options.videoId = setup.id;
+        player = new YT.Player('player', options);
+      };
+
+      window.addEventListener('message', function (e) {
+        if (e.source !== app || !ready || typeof e.data !== 'string') return;
+        var m;
+        try {
+          m = JSON.parse(e.data);
+        } catch (err) {
+          return;
+        }
+        if (!m || m.yt !== 1 || CALLS.indexOf(m.call) < 0) return;
+        player[m.call].apply(player, m.args || []);
+        report();
+      });
+
+      // The script failed to load (no network, blocked): the app shows its notice at once.
+      function failed() {
+        post({ type: 'error', code: -1 });
+      }
+    </script>
+    <script src="https://www.youtube.com/iframe_api" onerror="failed()"></script>
+  </body>
+</html>
