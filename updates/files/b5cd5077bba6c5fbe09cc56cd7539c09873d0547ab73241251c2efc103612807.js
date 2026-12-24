@@ -1,0 +1,1 @@
+export{r as t}from"./i18n-BUUC48o2.js";

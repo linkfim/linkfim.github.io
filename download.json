@@ -1,0 +1,29 @@
+{
+  "version": "0.2.1",
+  "date": "2026-12-24",
+  "platforms": {
+    "macos": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.1/LinkFim_0.2.1_aarch64.dmg",
+        "size": 4336064,
+        "sha256": "345c0bde6651d11da7c76eca86b3ae5fc9e7a00f940c85b3505e3dd8aefbb20b",
+        "arch": "arm64"
+      }
+    ],
+    "windows": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.1/LinkFim_0.2.1_x64-setup.exe",
+        "size": 3279598,
+        "sha256": "ae7b2d1a86a9007293e588efd7e360c605bfc98261daacb20c25becac2a2dadb",
+        "arch": "x64"
+      }
+    ],
+    "android": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.1/linkfim-0.2.1.apk",
+        "size": 1725358,
+        "sha256": "292fb745faa56f24eccd95ff9b3859739ce3112021d410df659ec1731194346c"
+      }
+    ]
+  }
+}

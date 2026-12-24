@@ -1,0 +1,104 @@
+{
+  "banners": [
+    {
+      "id": "contact",
+      "kind": "contact",
+      "title": { "en": "Advertise on LinkFim", "vi": "Đặt quảng cáo trên LinkFim" },
+      "text": {
+        "en": "Show your brand to movie and TV fans on the web, phones and TVs. Message us to book a spot.",
+        "vi": "Đưa thương hiệu của bạn đến người yêu phim trên web, điện thoại và TV. Nhắn cho chúng tôi để đặt chỗ."
+      },
+      "cta": { "en": "Contact us", "vi": "Liên hệ" },
+      "url": "https://facebook.com/linkfim"
+    },
+    {
+      "id": "crossroad-vi",
+      "kind": "affiliate",
+      "format": "native",
+      "title": { "en": "Cross Road - City Hop", "vi": "Qua Đường - Cross Road" },
+      "text": {
+        "en": "Help Con cross busy Vietnamese streets safely. A pixel game for Android.",
+        "vi": "Dắt Con qua phố an toàn, nhặt kem ngon. Game pixel cho Android."
+      },
+      "cta": { "en": "Get it on Google Play", "vi": "Tải trên Google Play" },
+      "image": "img/crossroad-vi.webp",
+      "url": "https://play.google.com/store/apps/details?id=com.spirit.crossroad",
+      "utm": { "source": "linkfim", "medium": "house", "campaign": "crossroad" },
+      "weight": 1,
+      "placements": ["home", "home-rail", "explore", "detail", "shorts", "genre", "networks", "ost"],
+      "devices": ["phone", "tablet", "desktop", "tv"],
+      "languages": ["vi"]
+    },
+    {
+      "id": "crossroad-en",
+      "kind": "affiliate",
+      "format": "native",
+      "title": { "en": "Cross Road - City Hop", "vi": "Qua Đường - Cross Road" },
+      "text": {
+        "en": "Help Con cross busy Vietnamese streets safely. A pixel game for Android.",
+        "vi": "Dắt Con qua phố an toàn, nhặt kem ngon. Game pixel cho Android."
+      },
+      "cta": { "en": "Get it on Google Play", "vi": "Tải trên Google Play" },
+      "image": "img/crossroad-en.webp",
+      "url": "https://play.google.com/store/apps/details?id=com.spirit.crossroad",
+      "utm": { "source": "linkfim", "medium": "house", "campaign": "crossroad" },
+      "weight": 1,
+      "placements": ["home", "home-rail", "explore", "detail", "shorts", "genre", "networks", "ost"],
+      "devices": ["phone", "tablet", "desktop", "tv"],
+      "languages": ["en"]
+    },
+    {
+      "id": "beecube-x2max",
+      "kind": "affiliate",
+      "format": "native",
+      "title": { "en": "Mini projector", "vi": "Máy chiếu mini" },
+      "text": {
+        "en": "BeeCube X2 Max: turn your bedroom into a cinema. Genuine, 12-month warranty.",
+        "vi": "BeeCube X2 Max: biến phòng ngủ thành rạp phim, chính hãng, bảo hành 12 tháng."
+      },
+      "cta": { "en": "See on Shopee", "vi": "Xem trên Shopee" },
+      "image": "img/beecube-x2max.webp",
+      "url": "https://s.shopee.vn/80FFpCGq4Q",
+      "utm": false,
+      "weight": 1,
+      "placements": ["home", "home-rail", "explore", "detail", "shorts", "genre", "networks", "ost"],
+      "devices": ["phone", "tablet", "desktop", "tv"],
+      "languages": ["vi", "en"]
+    },
+    {
+      "id": "macbox-phone-stand",
+      "kind": "affiliate",
+      "format": "native",
+      "title": { "en": "Phone stand", "vi": "Giá đỡ điện thoại" },
+      "text": {
+        "en": "Hands-free phone stand for movie nights, adjustable height and angle.",
+        "vi": "Xem phim rảnh tay, chỉnh độ cao và góc tuỳ ý."
+      },
+      "cta": { "en": "See on Shopee", "vi": "Xem trên Shopee" },
+      "image": "img/macbox-phone-stand.webp",
+      "url": "https://s.shopee.vn/6L71qL0sqt",
+      "utm": false,
+      "weight": 1,
+      "placements": ["home", "home-rail", "explore", "detail", "shorts", "genre", "networks", "ost"],
+      "devices": ["phone", "tablet", "desktop", "tv"],
+      "languages": ["vi", "en"]
+    },
+    {
+      "id": "shopee-movie-night",
+      "kind": "affiliate",
+      "format": "carousel",
+      "title": { "en": "Picks for movie night", "vi": "Gợi ý cho tối xem phim" },
+      "cta": { "en": "See on Shopee", "vi": "Xem trên Shopee" },
+      "items": [
+        { "title": { "en": "BeeCube projector", "vi": "Máy chiếu BeeCube" }, "image": "img/beecube-x2max.webp", "url": "https://s.shopee.vn/80FFpCGq4Q" },
+        { "title": { "en": "Phone stand", "vi": "Giá đỡ điện thoại" }, "image": "img/macbox-phone-stand.webp", "url": "https://s.shopee.vn/6L71qL0sqt" }
+      ],
+      "url": "https://s.shopee.vn/80FFpCGq4Q",
+      "utm": false,
+      "weight": 1,
+      "placements": ["home"],
+      "devices": ["phone", "tablet", "desktop", "tv"],
+      "languages": ["vi", "en"]
+    }
+  ]
+}
