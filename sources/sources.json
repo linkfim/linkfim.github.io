@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "countries": [
+    {
+      "code": "VN",
+      "title": {
+        "vi": "Việt Nam",
+        "en": "Vietnam"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "tv360",
+      "kind": "service",
+      "country": "VN",
+      "contentCountries": [
+        "*"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "title": {
+        "vi": "TV360",
+        "en": "TV360"
+      },
+      "description": {
+        "vi": "Phim, truyền hình, thể thao",
+        "en": "Films, live TV, sport"
+      },
+      "logo": "logos/tv360.png",
+      "languages": [
+        "vi"
+      ],
+      "pricing": "paid",
+      "enabledByDefault": [
+        "VN"
+      ],
+      "surfaces": [
+        "title"
+      ],
+      "links": {
+        "home": "https://tv360.vn/",
+        "search": "https://tv360.vn/search?q={query}"
+      },
+      "linkPermission": "pending",
+      "titlesPermission": "pending"
+    },
+    {
+      "id": "vtvgo",
+      "kind": "service",
+      "country": "VN",
+      "contentCountries": [
+        "*"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "title": {
+        "vi": "VTVgo",
+        "en": "VTVgo"
+      },
+      "description": {
+        "vi": "Kênh VTV, thể thao",
+        "en": "VTV channels, sport"
+      },
+      "logo": "logos/vtvgo.png",
+      "languages": [
+        "vi"
+      ],
+      "pricing": "mixed",
+      "enabledByDefault": [
+        "VN"
+      ],
+      "surfaces": [
+        "title"
+      ],
+      "links": {
+        "home": "https://vtvgo.vn/",
+        "search": "https://vtvgo.vn/search?q={query}"
+      },
+      "linkPermission": "pending",
+      "titlesPermission": "pending"
+    },
+    {
+      "id": "fpt-play",
+      "kind": "service",
+      "country": "VN",
+      "contentCountries": [
+        "*"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "title": {
+        "vi": "FPT Play",
+        "en": "FPT Play"
+      },
+      "description": {
+        "vi": "Phim, truyền hình, thể thao",
+        "en": "Films, live TV, sport"
+      },
+      "logo": "logos/fpt-play.png",
+      "languages": [
+        "vi"
+      ],
+      "pricing": "paid",
+      "enabledByDefault": [
+        "VN"
+      ],
+      "surfaces": [
+        "title"
+      ],
+      "links": {
+        "home": "https://fptplay.vn/",
+        "search": "https://fptplay.vn/tim-kiem?k={query}"
+      },
+      "linkPermission": "pending",
+      "titlesPermission": "pending"
+    },
+    {
+      "id": "vieon",
+      "kind": "service",
+      "country": "VN",
+      "contentCountries": [
+        "*"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "title": {
+        "vi": "VieON",
+        "en": "VieON"
+      },
+      "description": {
+        "vi": "Phim, show, TV",
+        "en": "Films, shows, live TV"
+      },
+      "logo": "logos/vieon.png",
+      "languages": [
+        "vi"
+      ],
+      "pricing": "mixed",
+      "enabledByDefault": [
+        "VN"
+      ],
+      "surfaces": [
+        "title"
+      ],
+      "links": {
+        "home": "https://vieon.vn/",
+        "search": "https://vieon.vn/tim-kiem/?q={query}"
+      },
+      "linkPermission": "pending",
+      "titlesPermission": "pending"
+    },
+    {
+      "id": "galaxy-play",
+      "kind": "service",
+      "country": "VN",
+      "contentCountries": [
+        "*"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "title": {
+        "vi": "Galaxy Play",
+        "en": "Galaxy Play"
+      },
+      "description": {
+        "vi": "Phim rạp, phim Việt",
+        "en": "Cinema, Vietnamese films"
+      },
+      "logo": "logos/galaxy-play.png",
+      "languages": [
+        "vi"
+      ],
+      "pricing": "mixed",
+      "enabledByDefault": [
+        "VN"
+      ],
+      "surfaces": [
+        "title"
+      ],
+      "links": {
+        "home": "https://galaxyplay.vn/",
+        "search": "https://galaxyplay.vn/search?q={query}"
+      },
+      "linkPermission": "pending",
+      "titlesPermission": "pending"
+    }
+  ]
+}
