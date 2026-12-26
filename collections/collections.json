@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "tet-2027-kids",
+      "title": { "en": "Tết films for kids", "vi": "Phim Tết cho bé" },
+      "from": "2027-01-23",
+      "to": "2027-02-21",
+      "movies": [354912, 263109, 568124, 8392, 862, 9502, 277834, 150540, 346648, 10674, 269149, 14160]
+    },
+    {
+      "id": "phim-viet-hay",
+      "title": { "en": "Great Vietnamese films", "vi": "Phim Việt hay" },
+      "movies": [361996, 386084, 1258626, 1124863, 19552, 486912, 913857, 1449973, 1607159, 468840, 780265]
+    },
+    {
+      "id": "weekend-anime",
+      "title": { "en": "Weekend anime", "vi": "Anime cuối tuần" },
+      "discover": {
+        "with_original_language": "ja",
+        "with_genres": "16,10751",
+        "certification_country": "US",
+        "certification.lte": "PG",
+        "vote_count.gte": 500
+      }
+    },
+    {
+      "id": "family-adventures",
+      "title": { "en": "Adventures for the whole family", "vi": "Phiêu lưu cùng cả nhà" },
+      "discover": {
+        "with_genres": "10751,12",
+        "without_genres": "16,27",
+        "certification_country": "US",
+        "certification.lte": "PG",
+        "vote_count.gte": 2000,
+        "sort_by": "vote_average.desc"
+      }
+    }
+  ]
+}

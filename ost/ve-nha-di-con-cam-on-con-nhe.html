@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <link rel="preload" as="font" type="font/woff" href="/fonts/Geist-Regular.woff" crossorigin="">
+    <link rel="preload" as="font" type="font/woff" href="/fonts/Geist-SemiBold.woff" crossorigin="">
+
+    <meta charset="UTF-8" />
+    <meta name="google" content="notranslate" />
+    <script>
+      try { if (localStorage.getItem("linkfim.lang") === "vi") document.documentElement.lang = "vi"; } catch (e) {}
+    </script>
+    <title>Cảm Ơn Con Nhé (Come Back Home, My Dear OST) · LinkFim</title>
+    <meta name="description" content="A warm song in which a parent thanks a child simply for being there. It fits Come Back Home, My Dear, the family series about a widowed father and his three very different daughters." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://linkfim.com/ost/ve-nha-di-con-cam-on-con-nhe" />
+    <meta name="application-name" content="LinkFim" />
+    <meta name="apple-mobile-web-app-title" content="LinkFim" />
+    <meta property="og:site_name" content="LinkFim" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Cảm Ơn Con Nhé (Come Back Home, My Dear OST) · LinkFim" />
+    <meta property="og:description" content="A warm song in which a parent thanks a child simply for being there. It fits Come Back Home, My Dear, the family series about a widowed father and his three very different daughters." />
+    <meta property="og:url" content="https://linkfim.com/ost/ve-nha-di-con-cam-on-con-nhe" />
+    <meta property="og:image" content="https://linkfim.com/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LinkFim" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cảm Ơn Con Nhé (Come Back Home, My Dear OST) · LinkFim" />
+    <meta name="twitter:description" content="A warm song in which a parent thanks a child simply for being there. It fits Come Back Home, My Dear, the family series about a widowed father and his three very different daughters." />
+    <meta name="twitter:image" content="https://linkfim.com/og-image.png" />
+    <meta name="twitter:image:alt" content="LinkFim" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#18191a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f0f2f5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#18191a" />
+    <style>html[data-theme=light]{background:#f0f2f5}html body{background:0 0}#no-webgl{color:#e4e6eb;max-width:60ch;padding:64px;font:32px/1.5 sans-serif}html[data-theme=light] #no-webgl{color:#050505}#splash{z-index:20;justify-content:center;align-items:center;width:100%;height:100%;display:flex;position:fixed;top:0;left:0}#splash svg{width:50vw;max-width:240px;height:auto}html.tv #splash svg{width:28vw;max-width:none}#start-note{color:#e4e6eb;text-align:center;width:100%;font:16px/1.5 sans-serif;position:absolute;bottom:12%;left:0}#start-note p{margin:0 16px 16px}#start-note button{font:inherit;color:#fff;cursor:pointer;background:#3a3b3c;border:0;border-radius:8px;padding:10px 20px}html.tv #start-note{font-size:2vw}#footer{z-index:21;color:#b0b3b8;text-align:center;width:100%;font:14px/1.5 sans-serif;position:fixed;bottom:0;left:0}#footer p{margin:0 16px 8px}</style>
+    <script>
+      if (/Web0S|webOS|Tizen|SMART-TV|SmartTV|HbbTV|VIDAA|AFT[A-Z]|CrKey|Android TV/i.test(navigator.userAgent)) document.documentElement.className += " tv";
+    </script>
+    <script>
+      (function () {
+        if (location.protocol.indexOf("http") !== 0 || "__TAURI_INTERNALS__" in window) return;
+        var KEY = "linkfim.startReload", page = location.pathname + location.search, had = {}, tries = 0, busy = false;
+        function get(name, box) {
+          try { return window[box].getItem(name); } catch (e) { return null; }
+        }
+        function splash() { return document.getElementById("splash"); }
+        function read(url) {
+          return new Promise(function (ok, no) {
+            setTimeout(no, 8000);
+            fetch(url, { cache: "reload" }).then(function (r) {
+              if (!r.ok && url !== page) throw url;
+              return r.text();
+            }).then(ok, no);
+          });
+        }
+        function file(url) {
+          return had[url] || read(url).then(function (text) { return (had[url] = text); });
+        }
+        function whole() {
+          return read(page).then(function (html) {
+            var entry = /src="([^"]*\/assets\/)([^"]+\.js)"/.exec(html);
+            if (!entry) throw page;
+            return Promise.resolve(file(entry[1] + entry[2])).then(function (text) {
+              return Promise.all((text.match(/(assets|\.)\/[\w-]+\.js\b/g) || []).map(function (name) { return file(entry[1] + name.replace(/.*\//, "")); }));
+            });
+          });
+        }
+        function mayReload() {
+          var last = Number(get(KEY, "sessionStorage"));
+          if (last && Math.abs(Date.now() - last) < 300000) return false;
+          try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) { return false; }
+          return !!get(KEY, "sessionStorage");
+        }
+        function note() {
+          var over = splash(), vi = get("linkfim.lang", "localStorage") === "vi";
+          if (!over || document.getElementById("start-note")) return;
+          var box = document.createElement("div"), text = document.createElement("p"), button = document.createElement("button");
+          box.id = "start-note";
+          box.setAttribute("role", "alert");
+          text.textContent = vi ? "LinkFim mở lâu hơn bình thường." : "LinkFim is taking longer than usual to open.";
+          button.textContent = vi ? "Thử lại" : "Try again";
+          button.onclick = function () {
+            var go = function () { location.reload(); };
+            button.disabled = true;
+            setTimeout(go, 5000);
+            whole().then(go, go);
+          };
+          box.appendChild(text);
+          box.appendChild(button);
+          over.appendChild(box);
+          button.focus();
+        }
+        function look() {
+          whole().then(function () {
+            if (!splash()) return;
+            if (mayReload()) location.reload();
+            else note();
+          }, function () {
+            if (!splash()) return;
+            note();
+            if (++tries < 48) setTimeout(look, 5000);
+          });
+        }
+        window.__startFailed = function () {
+          if (busy || !splash()) return;
+          busy = true;
+          look();
+        };
+        window.addEventListener("error", function (e) {
+          var at = e.target;
+          if (at && at.tagName === "SCRIPT" && /\/assets\//.test(at.src)) window.__startFailed();
+        }, true);
+        (function slow() {
+          setTimeout(function () {
+            if (document.hidden) slow();
+            else note();
+          }, 12000);
+        })();
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BdDhkAtH.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-DdBB-4Xk.js">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <style>html, body { margin: 0; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; overscroll-behavior: none; touch-action: none; background: #18191a; }
+body { position: fixed; top: 0; right: 0; bottom: 0; left: 0; }
+canvas { display: block; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+html[data-input="key"] canvas { cursor: none !important; }</style>
+    <script>{
+globalThis.__TV_UI_BASE__ = "/";
+}</script>
+  </head>
+  <body>
+    <div id="splash" style="background: #18191a"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 100" width="334" height="100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A45"/><stop offset="1" stop-color="#E0245E"/></linearGradient></defs><g transform="translate(0 0) scale(1)"><rect width="100" height="100" rx="22" fill="url(#g)"/><rect x="18" y="24" width="64" height="52" rx="8" fill="#fff"/><g fill="#E0245E" opacity=".9"><rect x="24" y="28" width="6" height="5" rx="1.5"/><rect x="36" y="28" width="6" height="5" rx="1.5"/><rect x="48" y="28" width="6" height="5" rx="1.5"/><rect x="60" y="28" width="6" height="5" rx="1.5"/><rect x="72" y="28" width="5" height="5" rx="1.5"/><rect x="24" y="67" width="6" height="5" rx="1.5"/><rect x="36" y="67" width="6" height="5" rx="1.5"/><rect x="48" y="67" width="6" height="5" rx="1.5"/><rect x="60" y="67" width="6" height="5" rx="1.5"/><rect x="72" y="67" width="5" height="5" rx="1.5"/></g><polygon points="44,40 60,50 44,60" fill="#0B1020" stroke="#0B1020" stroke-width="4" stroke-linejoin="round"/></g><path fill="#FFFFFF" d="M149.15 70L124.49 70L124.49 30L133.48 30L133.48 62.11L149.15 62.11M163.91 70L155.14 70L155.14 46.44L151.14 46.44L151.14 39.97L163.91 39.97L163.91 70M158.54 37.01Q156.08 37.01 154.90 35.73Q153.72 34.44 153.72 32.47Q153.72 30.44 154.90 29.15Q156.08 27.86 158.54 27.86Q161.01 27.86 162.18 29.15Q163.36 30.44 163.36 32.47Q163.36 34.44 162.18 35.73Q161.01 37.01 158.54 37.01M179.93 70L171.16 70L171.16 39.97L178.12 39.97L178.12 47.53Q178.40 46.27 178.84 45.18Q179.99 42.11 182.40 40.58Q184.81 39.04 188.26 39.04L188.64 39.04Q193.90 39.04 196.67 42.47Q199.44 45.89 199.44 52.85L199.44 70L190.67 70L190.67 52.36Q190.67 49.95 189.25 48.41Q187.82 46.88 185.41 46.88Q182.95 46.88 181.44 48.44Q179.93 50 179.93 52.52M237.05 70L227.18 70L217.71 55.97L214.80 55.97L214.80 70L206.03 70L206.03 30L214.80 30L214.80 54.27L225.71 39.97L234.91 39.97L225.05 52.79"/><path fill="#FF4F5E" d="M249.67 70L240.68 70L240.68 30L264.68 30L264.68 37.45L249.67 37.45L249.67 46.44L264.03 46.44L264.03 53.89L249.67 53.89M279.88 70L271.12 70L271.12 46.44L267.12 46.44L267.12 39.97L279.88 39.97L279.88 70M274.51 37.01Q272.05 37.01 270.87 35.73Q269.69 34.44 269.69 32.47Q269.69 30.44 270.87 29.15Q272.05 27.86 274.51 27.86Q276.98 27.86 278.16 29.15Q279.34 30.44 279.34 32.47Q279.34 34.44 278.16 35.73Q276.98 37.01 274.51 37.01M295.90 70L287.14 70L287.14 39.97L294.10 39.97L294.10 47.53Q294.37 46.27 294.75 45.23Q295.90 42.16 298.21 40.60Q300.51 39.04 303.85 39.04L304.23 39.04Q307.63 39.04 309.90 40.60Q312.18 42.16 313.38 45.23Q313.44 45.40 313.49 45.51Q313.49 45.40 313.60 45.23Q314.75 42.16 317.05 40.60Q319.36 39.04 322.70 39.04L323.08 39.04Q326.48 39.04 328.81 40.60Q331.14 42.16 332.34 45.23Q333.55 48.30 333.55 52.90L333.55 70L324.78 70L324.78 52.41Q324.78 49.95 323.49 48.41Q322.21 46.88 319.85 46.88Q317.49 46.88 316.12 48.44Q314.75 50 314.75 52.58L314.75 70L305.93 70L305.93 52.41Q305.93 49.95 304.64 48.41Q303.36 46.88 301.05 46.88Q298.64 46.88 297.27 48.44Q295.90 50 295.90 52.58"/></svg></div>
+    <script>(function(){var n=new Date(),d=(n.getMonth()+1)*100+n.getDate(),y=n.getFullYear()*1e4+d,q=/[?&]season=([\w-]+)/.exec(location.search),s=document.querySelector("#splash svg");try{if(localStorage.getItem("linkfim.holiday")==="0")return}catch(e){}[["christmas",[1215,1231,101,101],"<g transform=\"translate(20 13) rotate(-22) scale(.72)\"><path d=\"M-25-3C-24-26-10-40 8-39C27-38 38-26 41-9C33-15 27-17 22-15C24-10 25-6 25-3Z\" fill=\"#D7263D\"/><path d=\"M22-15C18-24 10-29 2-29C12-25 18-16 19-3H25C25-6 24-10 22-15Z\" fill=\"#A8182F\"/><rect x=\"-31\" y=\"-7\" width=\"62\" height=\"15\" rx=\"7.5\" fill=\"#fff\" stroke=\"#C6CEDA\"/><path d=\"M-24 5.5H24A7.5 7.5 0 0 0 30-1C28 2 26 3 22 3H-22C-26 3-28 2-30-1A7.5 7.5 0 0 0-24 5.5Z\" fill=\"#D5DCE6\"/><circle cx=\"42\" cy=\"-7\" r=\"8.5\" fill=\"#fff\" stroke=\"#C6CEDA\"/><path d=\"M35-3A8.5 8.5 0 0 0 50-5A9 9 0 0 1 35-3Z\" fill=\"#D5DCE6\"/><\/g>"],["tet",[20270130,20270215,20280119,20280204,20290206,20290222,20300126,20300211,20310116,20310201,20320204,20320220,20330123,20330209,20340211,20340228,20350131,20350217,20360120,20360206,20370207,20370224,20380127,20380213,20390117,20390202,20400205,20400221,20410125,20410210,20420114,20420131,20430202,20430219,20440122,20440208,20450209,20450226],"<path d=\"M-7 27C-3 14 6 5 20 1C32-2 42-4 52-9\" fill=\"none\" stroke=\"#6B3E26\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M44-3C46 6 53 7 57 4C55-2 49-5 44-3ZM-4 28C-11 28-13 22-11 18C-6 19-3 23-4 28Z\" fill=\"#3E9B4F\"/><circle cx=\"54\" cy=\"-8\" r=\"4\" fill=\"#FFC928\"/><g transform=\"translate(7 9) scale(1.85)\"><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(0)\" fill=\"#FFC928\" stroke=\"#E09A00\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(72)\" fill=\"#FFC928\" stroke=\"#E09A00\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(144)\" fill=\"#FFC928\" stroke=\"#E09A00\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(216)\" fill=\"#FFC928\" stroke=\"#E09A00\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(288)\" fill=\"#FFC928\" stroke=\"#E09A00\" stroke-width=\".7\"/><circle r=\"2.6\" fill=\"#D9480F\"/><\/g><g transform=\"translate(34 2) rotate(20) scale(1.3)\"><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(0)\" fill=\"#F88DB2\" stroke=\"#D9567F\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(72)\" fill=\"#F88DB2\" stroke=\"#D9567F\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(144)\" fill=\"#F88DB2\" stroke=\"#D9567F\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(216)\" fill=\"#F88DB2\" stroke=\"#D9567F\" stroke-width=\".7\"/><path d=\"M0 0C-7-3-6.5-10-1.6-10.4L0-9.4 1.6-10.4C6.5-10 7-3 0 0Z\" transform=\"rotate(288)\" fill=\"#F88DB2\" stroke=\"#D9567F\" stroke-width=\".7\"/><circle r=\"2.6\" fill=\"#FFE08A\"/><\/g>"]].forEach(function(a){for(var r=a[1],o=q&&q[1]===a[0],i=0,v;!q&&i<r.length;i+=2){v=r[i]>9999?y:d;o=o||v>=r[i]&&v<=r[i+1]}if(o){s.style.overflow="visible";s.innerHTML+=a[2]}})})()</script>
+    <div id="app"></div>
+    <noscript>
+      <footer id="footer">
+        <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+        <p lang="vi">Hoàng Sa &amp; Trường Sa là của Việt Nam!</p>
+        <p>Hoang Sa (Paracel) &amp; Truong Sa (Spratly) Islands belong to Vietnam!</p>
+      </footer>
+    </noscript>
+    <p id="no-webgl" hidden></p>
+  </body>
+</html>

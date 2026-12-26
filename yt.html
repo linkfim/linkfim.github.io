@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>LinkFim · YouTube</title>
+    <style>
+      html, body, #player { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="player"></div>
+    <script>
+      (function () {
+        if (typeof window.queueMicrotask !== 'function') {
+          window.queueMicrotask = function (fn) {
+            Promise.resolve().then(fn)['catch'](function (e) {
+              setTimeout(function () {
+                throw e;
+              }, 0);
+            });
+          };
+        }
+      })();
+
+      var CALLS = ['loadVideoById', 'cueVideoById', 'playVideo', 'pauseVideo', 'seekTo', 'mute', 'unMute', 'setVolume', 'stopVideo'];
+      var RELAY_EVERY = 250;
+      var app = window.parent;
+      var player;
+      var ready = false;
+      var captions = '';
+
+      function post(message) {
+        message.yt = 1;
+        app.postMessage(JSON.stringify(message), '*');
+      }
+
+      function report() {
+        if (!ready || !player || !player.getPlayerState) return;
+        post({ type: 'state', state: player.getPlayerState(), time: player.getCurrentTime() || 0, duration: player.getDuration() || 0 });
+      }
+
+      function showCaptions() {
+        var tracks = captions && ready && player.getOption && player.getOption('captions', 'tracklist');
+        for (var i = 0; tracks && i < tracks.length; i++) {
+          var code = tracks[i].languageCode;
+          if (tracks[i].kind !== 'asr' && (code === captions || code.indexOf(captions + '-') === 0)) {
+            player.setOption('captions', 'track', { languageCode: code });
+            return;
+          }
+        }
+      }
+
+      var setup = {};
+      try {
+        setup = JSON.parse(decodeURIComponent(location.hash.slice(1))) || {};
+      } catch (e) {
+        setup = {};
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        var vars = setup.vars || {};
+        vars.origin = location.protocol + '//' + location.host;
+        vars.enablejsapi = 1;
+        var options = {
+          width: '100%',
+          height: '100%',
+          playerVars: vars,
+          events: {
+            onReady: function () {
+              ready = true;
+              post({ type: 'ready' });
+              report();
+              setInterval(report, RELAY_EVERY);
+            },
+            onStateChange: report,
+            onApiChange: showCaptions,
+            onError: function (e) {
+              post({ type: 'error', code: e.data });
+            }
+          }
+        };
+        if (setup.id) options.videoId = setup.id;
+        player = new YT.Player('player', options);
+      };
+
+      window.addEventListener('message', function (e) {
+        if (e.source !== app || !ready || typeof e.data !== 'string') return;
+        var m;
+        try {
+          m = JSON.parse(e.data);
+        } catch (err) {
+          return;
+        }
+        if (m && m.yt === 1 && m.call === 'captions') {
+          captions = String((m.args && m.args[0]) || '');
+          showCaptions();
+          return;
+        }
+        if (!m || m.yt !== 1 || CALLS.indexOf(m.call) < 0) return;
+        player[m.call].apply(player, m.args || []);
+        report();
+      });
+
+      function failed() {
+        post({ type: 'error', code: -1 });
+      }
+    </script>
+    <script src="https://www.youtube.com/iframe_api" onerror="failed()"></script>
+  </body>
+</html>

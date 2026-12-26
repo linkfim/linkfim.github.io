@@ -1,0 +1,89 @@
+{
+  "kind": "app",
+  "app": "com.viestack.linkfim",
+  "version": "0.2.2",
+  "builtAt": "2026-12-25T00:37:36.119Z",
+  "entry": "index.html",
+  "minShell": "0.2.1",
+  "blob": true,
+  "files": [
+    {
+      "path": "apple-touch-icon.png",
+      "sha256": "a851e8e5f0a44cd35d78dddb10626ef6f02c836d31e8585bbdbc1445a4411288",
+      "size": 15560,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/index-DEnkMDyw.js",
+      "sha256": "10e8dc62343b3e98b24eaaecc70a79c274c2f501d929dfe98458f47229ed61de",
+      "size": 1338902,
+      "type": "text/javascript"
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "8cab78d9aab00c5a9affe3f06e5917a721ffbf1a5c56eb7021222e6fa1362b2f",
+      "size": 4773,
+      "type": "image/x-icon"
+    },
+    {
+      "path": "favicon.svg",
+      "sha256": "da9dd1a7ce61aee774dba9f05a23ff329188f5763c101913d559b07052ee862c",
+      "size": 1026,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "fonts/Geist-LICENSE.txt",
+      "sha256": "021caa749f89fecd7c2e40a50499de29e84d2bc19251659b47d499c2fbfffc17",
+      "size": 4384,
+      "type": "text/plain"
+    },
+    {
+      "path": "fonts/Geist-Regular.woff",
+      "sha256": "5bef2de5d36909172ad21f451b4b58bb36c8bb15f2c9a46c4a73e6ffa124bdd3",
+      "size": 19900,
+      "type": "font/woff"
+    },
+    {
+      "path": "fonts/Geist-SemiBold.woff",
+      "sha256": "ab9e935e7d440edba9f5577a0d59006a807c7f8f0bf5e7f8b4b23c2afa390de3",
+      "size": 20564,
+      "type": "font/woff"
+    },
+    {
+      "path": "icon-192.png",
+      "sha256": "6ae17450ac1b8508564ac21e45423ead75e2c43a30e063739fe41deff22ed0e8",
+      "size": 13940,
+      "type": "image/png"
+    },
+    {
+      "path": "icon-512.png",
+      "sha256": "4382250403732abbcfc22eb679d20db4adae576f478390a826647a8a05978fd8",
+      "size": 51429,
+      "type": "image/png"
+    },
+    {
+      "path": "icon-maskable-512.png",
+      "sha256": "5086af4f94bffe954752ea5c67f8eafb6ac54749ef48069a10831c97537aed52",
+      "size": 54440,
+      "type": "image/png"
+    },
+    {
+      "path": "index.html",
+      "sha256": "f6ee9913a0eba832cdf5977795d57fd8392df4e9510d8e811464824b4817ca6d",
+      "size": 14482,
+      "type": "text/html"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "0b19f6b27bc371dd71b185361718015e5d35630cd7bf9e848dd288b0e834c789",
+      "size": 664,
+      "type": "application/octet-stream"
+    },
+    {
+      "path": "tmdb-logo.png",
+      "sha256": "862bd4912c4adb6ee6faa48ec28c5565a382274ff3a1061757c5a6cf774bcdb8",
+      "size": 25740,
+      "type": "image/png"
+    }
+  ]
+}
