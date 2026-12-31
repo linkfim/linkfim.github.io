@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="robots" content="noindex" />
+    <title>LinkFim</title>
+  </head>
+  <body>
+    <div style="height: 1000px"></div>
+    <script>
+      (function () {
+        var APPS = [location.origin, "http://tauri.localhost", "tauri://localhost", "capacitor://localhost"];
+        var jar = {};
+        var app = "";
+        var id = "";
+        window.dataLayer = [];
+        function gtag() {
+          window.dataLayer.push(arguments);
+        }
+        function tell(message) {
+          window.parent.postMessage({ linkfimGa: message }, app || "*");
+        }
+        Object.defineProperty(document, "cookie", {
+          get: function () {
+            return Object.keys(jar)
+              .map(function (name) {
+                return name + "=" + jar[name];
+              })
+              .join("; ");
+          },
+          set: function (text) {
+            var pair = /^\s*([^=;]+)=([^;]*)/.exec(String(text));
+            if (!pair || pair[1].indexOf("_ga") !== 0) return;
+            jar[pair[1]] = pair[2];
+            tell({ jar: jar });
+          },
+        });
+        document.hasFocus = function () {
+          return true;
+        };
+        window.addEventListener("message", function (e) {
+          var m = e.data && e.data.linkfimGa;
+          if (e.source !== window.parent || APPS.indexOf(e.origin) < 0 || !m) return;
+          if (m.off) {
+            window["ga-disable-" + id] = true;
+            tell({ off: true });
+            return;
+          }
+          if (!app) {
+            if (!/^G-[A-Z0-9]+$/.test(m.id)) return;
+            app = e.origin;
+            id = m.id;
+            jar = m.jar || {};
+            var script = document.createElement("script");
+            script.async = true;
+            script.src = "https://www.googletagmanager.com/gtag/js?id=" + m.id;
+            script.onerror = function () {
+              tell({ failed: true });
+            };
+            document.head.appendChild(script);
+          }
+          for (var i = 0; i < m.calls.length; i++) gtag.apply(null, m.calls[i]);
+        });
+        tell({ ready: true });
+      })();
+    </script>
+  </body>
+</html>

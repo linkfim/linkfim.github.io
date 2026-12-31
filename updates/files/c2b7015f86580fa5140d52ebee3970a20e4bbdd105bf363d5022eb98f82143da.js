@@ -1,0 +1,1 @@
+function e(e){Promise.resolve().then(e)}var t=typeof globalThis<`u`?globalThis:self;function n(e,t,n){for(;e.length<t;)e=n+e;return e}export{e as n,n as r,t};

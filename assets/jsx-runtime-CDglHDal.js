@@ -1,0 +1,1 @@
+import{W as e,d as t}from"./solid-CAINDoHf.js";function n(n){return e()?t(()=>n(),{sync:!0}):n}export{n as t};

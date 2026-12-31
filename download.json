@@ -1,0 +1,43 @@
+{
+  "version": "0.2.2",
+  "date": "2026-12-25",
+  "platforms": {
+    "tv": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.2/com.viestack.linkfim_0.2.2_all.ipk",
+        "size": 586834,
+        "sha256": "46016df801d376bbfcf89f8b0c717de898940d3e2c49f30ffdbed7e1a749ced0",
+        "system": "webos"
+      },
+      {
+        "url": "https://linkfim.com/downloads/0.2.2/LinkFim_0.2.2.wgt",
+        "size": 589277,
+        "sha256": "9904fd3159957f87cbdbe862ccb03302537e9bcdb06c9a57dcb7499cd01ef45a",
+        "system": "tizen"
+      }
+    ],
+    "macos": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.2/LinkFim_0.2.2_aarch64.dmg",
+        "size": 4343606,
+        "sha256": "dbfefce6b9fa6a84da8c7920e21fc585d09620cac96c9031deee22fc775a3dec",
+        "arch": "arm64"
+      }
+    ],
+    "windows": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.2/LinkFim_0.2.2_x64-setup.exe",
+        "size": 3283745,
+        "sha256": "4ddbda31432121cf56948080e8b5d2544ffae2e4cff2b33d30da493650c6a291",
+        "arch": "x64"
+      }
+    ],
+    "android": [
+      {
+        "url": "https://linkfim.com/downloads/0.2.2/linkfim-0.2.2.apk",
+        "size": 1734244,
+        "sha256": "93c3428dbf9426c0296686d14b6b2687c1978018690c418c0ce5abc6d004a25f"
+      }
+    ]
+  }
+}
